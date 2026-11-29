@@ -6,11 +6,39 @@
 		<title> Ejemplo </title>
 		<link rel="stylesheet" href="estilos.css" type="text/css" />
 
+	<script>
+
+		function message() {alert("¡Hola!");}
+
+		function colorchange() {
+
+		
+
+				var p = document.getElementById("id6")
+		
+				p.style.color = "red";
+
+			
+			}
+
+
+	</script>
+
+
+
 	</head>
+
 
 	<body>
 		
 		<h1 class="ocultado"> Hola Mundo </h1>
+
+		<p id="id6" onMouseOver="colorchange()"> 
+
+			¡Este maravilloso texto cambia de color cuando te acercas a él con el ratón!
+
+		</p>
+
 
 		<table>
 
@@ -44,6 +72,11 @@
 		<img src=https://www.upm.es/sfs/Rectorado/Gabinete%20del%20Rector/Logos/UPM/Logotipo%20con%20Leyenda/LOGOTIPO%20leyenda%20color%20PNG.png style="width:400px;height:200px;">
 
 		<a href="https://www.upm.es"> Enlace a la UPM</a>
+
+		<br>
+
+
+		<input id="miboton" type="button" value="Pulsa para alerta" onclick="message()">
 			
 	</body>
 </html>
